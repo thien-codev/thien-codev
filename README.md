@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Nguyen%20Duc%20Thien&desc=Professional%20Developer%20%C2%B7%20iOS%20%C2%B7%20SwiftUI%20%C2%B7%20AI%20products&fontSize=42&fontColor=ffffff&descAlignY=62" width="100%" alt="Nguyen Duc Thien, Professional Developer: iOS, SwiftUI and AI products" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Nguyen%20Duc%20Thien&desc=Professional%20Developer%20%C2%B7%20iOS%20%C2%B7%20SwiftUI%20%C2%B7%20AI%20products&fontSize=42&fontColor=ffffff&fontAlignY=35&descAlignY=60" width="100%" alt="Nguyen Duc Thien, Professional Developer: iOS, SwiftUI and AI products" />
 
   <a href="https://www.linkedin.com/in/thiencodev"><img src="https://img.shields.io/badge/LinkedIn-thiencodev-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://medium.com/@thien.codev"><img src="https://img.shields.io/badge/Medium-%40thien.codev-000000?style=for-the-badge&logo=medium" alt="Medium" /></a>
@@ -10,19 +10,26 @@
 
 Professional Developer with **5+ years** of experience shipping **Swift** and **SwiftUI** apps across travel, navigation, education and AI translation.
 
-- 💼 At **Axon Active** since 2021
+- 💼 Professional Developer since **2021**
 - 📱 I work across **SwiftUI, UIKit** and **React Native**
 - 🧱 I focus on clean architecture, testing and CI/CD
 - 🤖 I use LLMs and AI tools to speed up development and build product features
 
-## 💼 Apps I have worked on
+## 🏢 Company projects
+
+> 🔒 I built these apps **as part of my job at a software company**. I can't share the company or app names publicly yet.
+
+| App from my company work | Stack | My contribution |
+| --- | --- | --- |
+| **Public transport app** | iOS | Codebase architecture, SDK integration, CI/CD pipelines, App Store release |
+| **Travel booking app** | iOS | Rewards, search, chat support, UIKit to SwiftUI migration |
+| **Trip planning app** | React Native | Features and bug fixes |
+| **Map and navigation apps** | iOS | Live location tracking, speed display, map zones and alerts |
+
+## 💼 Freelance projects
 
 | App | Stack | Highlights |
 | --- | --- | --- |
-| **HSL Flex** (2026 to now)<br/>Public transport, swipe to ride | iOS | Architected the codebase, integrated the internal SDK, built Fastlane and Jenkins pipelines, took it through App Review |
-| **[Go NYC](https://apps.apple.com/us/app/the-official-mta-app/id1297605670)** (2024 to now)<br/>New York trip planner | React Native | Features and bug fixes |
-| **[Sojo Travel](https://www.sojomobility.co.uk/)** (2021 to now)<br/>UK journeys and train tickets | iOS | Rewards and vouchers, timetable search, chat support, UIKit to SwiftUI migration |
-| **Swiss lake navigation** (2021 to now)<br/>[Zugersee](https://apps.apple.com/ch/app/zugerseen/id1552167024) · [Auf Kurs](https://apps.apple.com/ch/app/auf-kurs/id1361518116) · [Lake Lucerne](https://apps.apple.com/ch/app/vierwaldst%C3%A4ttersee-lakelucerne/id1050898152) | iOS | Live position, speed, map zones and alerts |
 | **698 Expat** (2024 to 2025, freelance)<br/>AI translation and writing assistant | iOS | Translation, subscriptions, camera input, streaming, CI/CD |
 | **[Umbalena Digital Library](https://apps.apple.com/vn/app/umbalena-school/id1616534003)** (2021 to 2022, freelance)<br/>Bilingual school library | iOS | Reading and listening, quizzes, offline media caching |
 
@@ -77,9 +84,5 @@ The iOS and Android client for the Upscale API.
 <p>
   <img src="https://skillicons.dev/icons?i=fastapi,spring,redis,docker,jenkins,git&theme=light" alt="FastAPI, Spring, Redis, Docker, Jenkins, Git" />
 </p>
-
-## 🎓 Education
-
-**Da Nang University of Technology** (2015 to 2019), Faculty of Electronics and Telecommunication Engineering
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
